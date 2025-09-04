@@ -1,4 +1,5 @@
 
+
 import './App.css'
 import StudyTimer from './studyTimer'
 
@@ -9,6 +10,7 @@ function App() {
     <>
       <div>
         <StudyTimer />
+        <h1>Welcome to my studytimer app</h1>
        </div>
     </>
   )
